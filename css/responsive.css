@@ -1,0 +1,149 @@
+/* TABLET & MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 20px;
+    margin-bottom: 50px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-sub {
+    font-size: 1rem;
+  }
+
+  .nav-menu {
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feat-card {
+    padding: 20px;
+  }
+
+  .feat-icon {
+    font-size: 2rem;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .navbar {
+    height: auto;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px 20px;
+    height: auto;
+  }
+
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .nav-link {
+    font-size: 0.8rem;
+  }
+
+  .hero {
+    padding: 30px 15px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+  }
+
+  .hero-ips {
+    gap: 15px;
+  }
+
+  .ip-card {
+    padding: 15px;
+  }
+
+  .section {
+    padding: 30px 15px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .features-grid {
+    gap: 15px;
+  }
+
+  .feat-card {
+    padding: 15px;
+  }
+
+  .feat-icon {
+    font-size: 1.8rem;
+  }
+
+  .feat-card h3 {
+    font-size: 1rem;
+  }
+
+  .feat-card p {
+    font-size: 0.85rem;
+  }
+
+  .footer-content {
+    gap: 20px;
+  }
+}
+
+/* LANDSCAPE ORIENTATION */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  main {
+    padding: 20px;
+  }
+}
